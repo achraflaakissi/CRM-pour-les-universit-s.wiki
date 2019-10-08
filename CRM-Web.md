@@ -52,3 +52,29 @@ Pour la gestion de toute campagne phoning ou e-mailing, que ce soit pour les cha
 * `Qualifier les campagnes.`
 * `Gérer les campagnes (Supprimer, verrouiller).`
 * `Créer de nouvelles campagnes pour le call center.`
+
+_**Profil Agent Call center**_
+
+* **Accueil :**
+Cette rubrique affiche à l’utilisateur les campagnes qui va traiter.
+* **Recherche :**
+En cas d’appel entrant ou sortant d’un contact non existant sur une campagne phoning, et afin de garder une plateforme fiable et une information partagée entre toutes les personnes concernées. Cette rubrique a été développée pour mettre à jour l’étape phoning et l’observation suite à l’appel en question.
+
+_**Profil Super Admin & Administrateur **_
+
+*** Accueil :**
+Cette rubrique affiche des statistiques sur le tôt des appels effectués de chaque semaine.
+* **Users :**
+Cette page permet d’ajouter un nouvel utilisateur.
+* **Validation des indirects :**
+La page de validation des contacts indirect & direct permet de vérifier s’il y a une erreur au niveau de la saisie (email, tel, gsm ….).
+*** Paramétrage :**
+Cette page permet à l’administrateur d’ajouter des villes, Nature contact, formation ….
+*** Action :**
+Cette page afficher tous les actions saisies par les utilisateurs.
+* **Affectation des établissements :**
+Dans cette page administrateur peut affecter les établissements non affectés à les chargés de promotion.
+* **Statistique :**
+Dans cette rubrique permet de consulter différents types de tableaux et graphes.
+* **Validation des campagnes :**
+Cette page permet d’affecter au call Centre les campagnes demandées par les chargés de promotion.
