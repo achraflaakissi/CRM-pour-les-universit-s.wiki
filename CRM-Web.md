@@ -29,3 +29,26 @@ Ce CRM comprend plusieurs rubriques à savoir :
 
 _**Profil Charge de promotion :**_
 * **Accueil :**
+Cette rubrique change d’un utilisateur à un autre, et regroupe le portefeuille commercial de chacun.
+* **Saisie des contacts :**
+Contact Direct ou Contact Indirect, tout en mettant des champs obligatoires nécessaires à la fiabilité de la base de données.
+* **Traitement des contacts :**
+Pour Contacts Directs et Indirects, avec la possibilité de transfert de contact de l’indirect au direct, ainsi que le tri des contacts par champs.
+* **Recherche**:
+En cas d’appel entrant ou sortant d’un contact non existant sur une campagne phoning, et afin de garder une plateforme fiable et une information partagée entre toutes les personnes concernées. Cette rubrique a été développée pour mettre à jour l’étape phoning et l’observation suite à l’appel en question.
+* **Gestion des rendez vous**:
+Cette rubrique gère tout rendez-vous pour dépôt de dossier, inscription ou visite.
+* **Actions** :
+Regroupe les actions commerciales de la journée de chaque chargé de promotion.
+* **Qualification des campagnes traitées** :
+Qualifier les étapes phoning de chaque campagne phoning traitée, pour une meilleure gestion des appels du call center et un meilleur traitement de la base de données.
+* **Fiches de synthèse individuelles** :
+Une fiche qui regroupe les informations nécessaires d’un candidat à l’équipe pédagogique lors du concours d’admission à savoir, le nom, prénom, niveau, établissement de provenance, formation demandée, notes …
+*** Gestion des doublons**
+Une rubrique qui aide au traitement de la base de données et supprimer les doublons, pour une meilleur visibilité et exploitation de la BDD.
+* **Traitement des campagnes**
+Pour la gestion de toute campagne phoning ou e-mailing, que ce soit pour les chargés de promotion ou le call center. Il est possible dans cette rubrique de :
+* `Ajouter de nouvelles campagnes.`
+* `Qualifier les campagnes.`
+* `Gérer les campagnes (Supprimer, verrouiller).`
+* `Créer de nouvelles campagnes pour le call center.`
