@@ -7,6 +7,8 @@ Plusieurs versions ont été mises en ligne en fonction des autorisations pour c
 L’application gère plusieurs profils :
 Super Administrateur, Administrateur, chargés de promotion, Call center, Agent de saisie.
 
+**Les technologies utilisées : PHP 5 / MySQL , bootstrap 3, html 5, JavaScript , JQuery**
+
 ### Problématiques liées au Ancien CRM
 
 * Interface compliquée pour un nouvel utilisateur.
