@@ -60,9 +60,9 @@ Cette rubrique affiche à l’utilisateur les campagnes qui va traiter.
 * **Recherche :**
 En cas d’appel entrant ou sortant d’un contact non existant sur une campagne phoning, et afin de garder une plateforme fiable et une information partagée entre toutes les personnes concernées. Cette rubrique a été développée pour mettre à jour l’étape phoning et l’observation suite à l’appel en question.
 
-_**Profil Super Admin & Administrateur **_
+__**Profil Super Admin & Administrateur**__
 
-*** Accueil :**
+* **Accueil :**
 Cette rubrique affiche des statistiques sur le tôt des appels effectués de chaque semaine.
 * **Users :**
 Cette page permet d’ajouter un nouvel utilisateur.
@@ -70,7 +70,7 @@ Cette page permet d’ajouter un nouvel utilisateur.
 La page de validation des contacts indirect & direct permet de vérifier s’il y a une erreur au niveau de la saisie (email, tel, gsm ….).
 *** Paramétrage :**
 Cette page permet à l’administrateur d’ajouter des villes, Nature contact, formation ….
-*** Action :**
+* **Action :**
 Cette page afficher tous les actions saisies par les utilisateurs.
 * **Affectation des établissements :**
 Dans cette page administrateur peut affecter les établissements non affectés à les chargés de promotion.
